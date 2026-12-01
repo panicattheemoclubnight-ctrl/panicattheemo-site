@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emo Wedding DJs | Panic At The Emo</title>
+<meta name="description" content="Book Panic At The Emo for your wedding. Emo and pop punk DJs on the mic, all night, for the couple who never grew out of it. UK wide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=Oswald:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0a12; --panel:#17111d; --line:#2e2338; --text:#f6f1f8; --muted:#b4a6bf;
+    --amber:#ffe14d; --amber-ink:#120a10; --pink:#ff3fb4;
+    --grad:linear-gradient(90deg,#ff3fb4 0%,#ff6fa8 45%,#ffe14d 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:"Space Grotesk",system-ui,sans-serif;font-size:18px;line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:"Oswald",Impact,sans-serif;font-weight:700;letter-spacing:.01em;line-height:1.05;text-transform:uppercase}
+  .btn{display:inline-block;background:var(--grad);color:var(--amber-ink);font-weight:800;text-decoration:none;padding:16px 26px;border-radius:999px;font-size:17px;letter-spacing:.02em}
+  .btn:hover{filter:brightness(1.08)}
+  .btn.ghost{background:transparent;color:var(--text);border:2px solid var(--line)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+  nav .logo{font-family:"Oswald",sans-serif;font-weight:700;font-size:22px;text-transform:uppercase;text-decoration:none}
+  nav .logo span{color:var(--amber)}
+
+  .hero{padding:70px 0 80px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+  .hero .tag{display:inline-block;border:1px solid var(--pink);color:var(--pink);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:22px}
+  .hero h1{font-size:clamp(46px,9vw,104px);max-width:12ch}
+  .hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{font-size:21px;color:var(--muted);max-width:34ch;margin:22px 0 34px}
+  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .hero::after{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,77,141,.28),transparent 65%);pointer-events:none}
+
+  section{padding:76px 0;border-bottom:1px solid var(--line)}
+  section h2{font-family:"Rubik Dirt",Impact,sans-serif;font-weight:400;color:var(--pink);font-size:clamp(38px,6vw,66px);margin-bottom:18px}
+  .lede{color:var(--muted);max-width:52ch;margin-bottom:36px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
+  .card h3{font-size:26px;margin-bottom:8px;color:var(--amber)}
+  .card p{color:var(--muted);font-size:17px}
+
+  .steps{counter-reset:s;display:grid;gap:14px;max-width:720px}
+  .steps li{list-style:none;counter-increment:s;display:flex;gap:18px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .steps li::before{content:counter(s);font-family:"Oswald",sans-serif;font-weight:700;font-size:28px;color:var(--amber-ink);background:var(--grad);min-width:48px;height:48px;border-radius:12px;display:grid;place-items:center}
+  .steps b{display:block;font-size:19px}
+  .steps span{color:var(--muted);font-size:17px}
+
+  .quote{font-family:"Oswald",sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(30px,5vw,52px);line-height:1.1;max-width:20ch}
+  .quote em{font-style:normal;color:var(--pink)}
+
+  details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px;max-width:760px}
+  summary{cursor:pointer;font-weight:600;font-size:19px}
+  details p{color:var(--muted);margin-top:10px;font-size:17px}
+
+  .book{text-align:center}
+  .book h2{max-width:16ch;margin:0 auto 18px}
+  .book .lede{margin:0 auto 30px}
+  .book .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .book small{display:block;color:var(--muted);margin-top:22px;font-size:15px}
+  .enquiry{max-width:640px;margin:0 auto;text-align:left;display:grid;gap:18px}
+  fieldset{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:22px;display:grid;gap:16px}
+  legend{font-family:"Oswald",sans-serif;font-weight:700;text-transform:uppercase;font-size:22px;color:var(--amber);padding:0 8px}
+  label{display:grid;gap:8px;font-weight:600;font-size:17px}
+  .opt{color:var(--muted);font-weight:400}
+  input,select,textarea{font:inherit;font-size:17px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--amber);border-color:transparent}
+  input[type=date],input[type=time]{color-scheme:dark}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .enquiry .btn{border:0;cursor:pointer;font-size:19px;padding:18px;width:100%}
+  .hp{position:absolute;left:-9999px}
+  .thanks{display:none;max-width:640px;margin:0 auto 24px;background:var(--panel);border:2px solid var(--amber);border-radius:18px;padding:26px}
+  .thanks h3{font-size:30px;color:var(--amber);margin-bottom:6px}
+  .thanks p{color:var(--muted)}
+  .thanks:target{display:block}
+  footer{padding:34px 0 60px;color:var(--muted);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <nav>
+    <a class="logo" href="/">Panic <span>At The</span> Emo</a>
+    <a class="btn ghost" href="#book">Check your date</a>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Weddings &amp; private parties</span>
+    <h1>It wasn't a phase. <em>Now marry it.</em></h1>
+    <p>The UK's emo club night, at your wedding. Two DJs on the mic, every anthem you screamed at 15, and a dancefloor your nan won't forget.</p>
+    <div class="ctas">
+      <a class="btn" href="#book">Check if your date's free</a>
+      <a class="btn ghost" href="#how">How it works</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Not your average wedding DJ</h2>
+    <p class="lede">We've spent six years packing out venues across the UK with emo and pop punk nights. Now we bring that night to yours.</p>
+    <div class="grid">
+      <div class="card"><h3>On the mic, all night</h3><p>We don't just press play. We hype the room, get everyone singing and keep the floor full until the lights come on.</p></div>
+      <div class="card"><h3>Your emo era, done properly</h3><p>Emo, pop punk, scene and the 2000s singalongs everyone secretly knows. Send us your must-plays and your never-plays.</p></div>
+      <div class="card"><h3>Every guest gets it</h3><p>Your mates will lose it. Your parents will know more words than they'll admit. Nobody sits down.</p></div>
+      <div class="card"><h3>We can bring the sound</h3><p>Got a venue system? Great. If not, we bring our own, sized to your guest list.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="quote">First dance to a power ballad. <em>Last dance in a circle pit.</em></p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How booking works</h2>
+    <ol class="steps">
+      <li><div><b>Fill in the form</b><span>Your date, venue and guest numbers. It takes two minutes.</span></div></li>
+      <li><div><b>Get your quote</b><span>We'll check the date and send a price, with or without our sound system.</span></div></li>
+      <li><div><b>Lock it in</b><span>A 50% deposit secures your date. The rest is due before the big day.</span></div></li>
+      <li><div><b>Build the setlist together</b><span>Must-plays, banned songs, your entrance track. We'll handle the rest.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Where do you play?</summary><p>All over the UK. Tell us where your venue is and we'll let you know.</p></details>
+    <details><summary>Do you only play emo?</summary><p>It's what we're known for, but it's your wedding. Want an hour of cheese before we go full emo? Just tell us.</p></details>
+    <details><summary>Do you have your own sound system?</summary><p>Yes. If your venue doesn't have one, we can bring ours for an extra fee based on your guest numbers.</p></details>
+    <details><summary>How far ahead should we book?</summary><p>As soon as you've got a date. We play club nights most weekends, so Saturdays go fast.</p></details>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <h2>Is your date still free?</h2>
+    <p class="lede">Fill this in and we'll come back to you with a quote. Takes two minutes, and "not sure yet" is a fine answer.</p>
+
+    <div id="thanks" class="thanks">
+      <h3>Got it! 🖤</h3>
+      <p>Thanks for getting in touch. We'll check your date and send your quote as soon as we can.</p>
+    </div>
+
+    <form class="enquiry" action="https://formsubmit.co/panicattheemoclubnight@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New wedding enquiry - Panic At The Emo">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://panicattheemo.co.uk/weddings.html#thanks">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+
+      <fieldset>
+        <legend>About you</legend>
+        <label>Your names<input type="text" name="Names" placeholder="e.g. Sam &amp; Alex" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Phone <span class="opt">(optional)</span><input type="tel" name="Phone"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>The wedding</legend>
+        <label>Wedding date<input type="text" name="Wedding date" placeholder="e.g. 14 Aug 2027, or 'summer 2027'" required></label>
+        <label>Venue name<input type="text" name="Venue" placeholder="or 'not booked yet'" required></label>
+        <label>Town or area<input type="text" name="Town or area" placeholder="e.g. Derby" required></label>
+        <label>Roughly how many evening guests?
+          <select name="Evening guests" required>
+            <option value="">Choose one</option><option>Under 50</option><option>50 to 100</option><option>100 to 150</option><option>150 to 200</option><option>200+</option><option>Not sure yet</option>
+          </select>
+        </label>
+        <label>What time would you want us?
+          <select name="Set time" required>
+            <option value="">Choose one</option><option>Evening only (around 7pm till late)</option><option>Afternoon and evening</option><option>Something else (tell us below)</option><option>Not sure yet</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>The venue</legend>
+        <label>Does the venue have its own sound system?
+          <select name="Venue sound system" required>
+            <option value="">Choose one</option><option>Yes</option><option>No, please bring yours</option><option>Not sure</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Last bits</legend>
+        <label>Anything else we should know? <span class="opt">(optional)</span><textarea name="Anything else" rows="3"></textarea></label>
+        <label>How did you hear about us?
+          <select name="Heard about us">
+            <option value="">Choose one</option><option>Been to a Panic night</option><option>Instagram</option><option>Facebook</option><option>TikTok</option><option>A friend</option><option>Other</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <button class="btn" type="submit">Check my date</button>
+    </form>
+
+    <small>Rather message us? <a href="https://www.instagram.com/panicattheemoclubnight/">DM us on Instagram</a> or email panicattheemoclubnight@gmail.com</small>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <span>© Panic At The Emo</span>
+    <a href="/">See our club nights</a>
+  </footer>
+</div>
+
+</body>
+</html>
