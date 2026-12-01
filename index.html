@@ -159,6 +159,7 @@ footer ul{list-style:none;display:grid;gap:8px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo-grid img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;display:block}@media(max-width:760px){.photo-grid{grid-template-columns:repeat(2,1fr);gap:8px}}
 </style>
 <style>
 #pate-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:560px;margin:0 auto;background:#121212;color:#eee;border:1px solid #333;border-radius:12px;padding:14px 16px;display:none;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;line-height:1.4;box-shadow:0 8px 30px rgba(0,0,0,.5)}
@@ -233,6 +234,26 @@ footer ul{list-style:none;display:grid;gap:8px}
   </div>
 </section>
 
+
+<section class="photos" id="photos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Real nights, real crowds</span>
+        <h2 class="section-title">This is Panic</h2>
+      </div>
+      <p>Packed rooms, every word screamed back, and the odd crowd surf. Here's what you're missing.</p>
+    </div>
+    <div class="photo-grid">
+      <img src="images/472778090_1156900983106508_6333937089685844702_n.jpg" alt="A packed crowd singing along at Panic At The Emo" loading="lazy">
+      <img src="images/430835536_923202219809720_7697455244848251125_n.jpg" alt="Crowd surfing at a Panic At The Emo club night" loading="lazy">
+      <img src="images/472140488_122124001124593840_8421226974992504849_n.jpg" alt="The front row screaming every word at Panic At The Emo" loading="lazy">
+      <img src="images/470826586_1166882445441695_6123909032683062867_n.jpg" alt="Hands in the air at a sold-out Panic At The Emo night" loading="lazy">
+      <img src="images/472774808_1156900996439840_1373540537466763727_n.jpg" alt="Friends in the MySpace photo booth at Panic At The Emo" loading="lazy">
+      <img src="images/474620151_122167584434320108_6758824218445142546_n.jpg" alt="Fancy dress at a Panic At The Emo themed night" loading="lazy">
+    </div>
+  </div>
+</section>
 
 <section class="merch" id="merch">
 <div class="wrap">
