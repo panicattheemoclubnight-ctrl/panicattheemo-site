@@ -43,7 +43,8 @@ h1,h2,h3,.display{font-family:'Oswald',Impact,sans-serif;font-weight:700;letter-
 .btn-ghost{border:2px solid rgba(255,255,255,.22);color:var(--text);padding:12px 24px;font-size:15px}
 .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
 .btn-sm{padding:10px 18px;font-size:13px}
-@media(max-width:760px){.nav ul li:not(:last-child){display:none}.nav .brand span{display:none}}
+@media(max-width:760px){.nav .wrap{height:auto;flex-direction:column;gap:6px;padding-top:8px;padding-bottom:10px}.nav .brand img{height:30px}.nav .brand span{display:none}.nav ul{gap:20px;justify-content:center}.nav ul li:last-child{display:none}.nav ul a{font-size:14px}.hero{padding-top:140px}}
+section{scroll-margin-top:80px}
 
 /* HERO */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;overflow:hidden}
@@ -114,6 +115,17 @@ section{padding:84px 0}
 .feat p{color:var(--muted);font-size:15px}
 
 /* GALLERY STRIP */
+
+/* MERCH */
+.merch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.merch-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .15s ease,border-color .15s ease}
+.merch-card:hover{transform:translateY(-4px);border-color:var(--pink)}
+.merch-img{aspect-ratio:1/1;background:#1d1524;display:flex;align-items:center;justify-content:center}
+.merch-img img{width:100%;height:100%;object-fit:cover}
+.merch-info{padding:14px 16px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.merch-info b{font-size:15px}
+.merch-info span{color:var(--yellow);font-weight:700;font-size:15px;white-space:nowrap}
+@media(max-width:760px){.merch-grid{grid-template-columns:1fr 1fr}}
 
 /* FOLLOW / CTA */
 .cta-band{text-align:center}
@@ -218,6 +230,25 @@ footer ul{list-style:none;display:grid;gap:8px}
   </div>
 </section>
 
+
+<section class="merch" id="merch">
+<div class="wrap">
+<div class="section-head reveal">
+<div>
+<span class="eyebrow">Our sister brand</span>
+<h2 class="section-title">Need something to wear?</h2>
+</div>
+<p>Turn up in the fit. Still Not Okay is our emo clothing brand: tees, hoodies and more, printed here in the UK. You might even win some on the night.</p>
+</div>
+<div class="merch-grid reveal">
+<a class="merch-card" href="https://www.stillnotokay.com/products/emo-era-t-shirt" target="_blank" rel="noopener"><div class="merch-img"><img src="https://cdn.shopify.com/s/files/1/0908/5373/6826/files/emo_era_tee_final.png?v=1795102377&width=600" alt="Emo Era T Shirt" loading="lazy"></div><div class="merch-info"><b>Emo Era T Shirt</b><span>£31.99</span></div></a>
+<a class="merch-card" href="https://www.stillnotokay.com/products/gerard-t-shirt" target="_blank" rel="noopener"><div class="merch-img"><img src="https://cdn.shopify.com/s/files/1/0908/5373/6826/files/gerardtshirtfinal_-2.png?v=1792754584&width=600" alt="Gerard T Shirt" loading="lazy"></div><div class="merch-info"><b>Gerard T Shirt</b><span>£31.99</span></div></a>
+<a class="merch-card" href="https://www.stillnotokay.com/products/e-m-o-hoodie" target="_blank" rel="noopener"><div class="merch-img"><img src="https://cdn.shopify.com/s/files/1/0908/5373/6826/files/e.m.ohoodfinal.png?v=1791293354&width=600" alt="E.M.O Hoodie" loading="lazy"></div><div class="merch-info"><b>E.M.O Hoodie</b><span>£49.99</span></div></a>
+<a class="merch-card" href="https://www.stillnotokay.com/products/the-abc-of-emo" target="_blank" rel="noopener"><div class="merch-img"><img src="https://cdn.shopify.com/s/files/1/0908/5373/6826/files/1-cover.jpg?v=1791171261&width=600" alt="The ABC of Emo (book)" loading="lazy"></div><div class="merch-info"><b>The ABC of Emo (book)</b><span>£14.99</span></div></a>
+</div>
+<div style="text-align:center;margin-top:30px" class="reveal"><a class="btn btn-primary" href="https://www.stillnotokay.com" target="_blank" rel="noopener">Shop Still Not Okay</a></div>
+</div>
+</section>
 
 <section class="cta-band">
   <div class="wrap reveal">
