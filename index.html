@@ -327,20 +327,24 @@ footer ul{list-style:none;display:grid;gap:8px}
 // ===== EDIT EVENTS HERE =====
 // url: Skiddle ticket link (leave "" to show "Tickets coming soon")
 const EVENTS = [
-  {date:"2026-11-14", time:"10pm – 2am", city:"Nottingham", venue:"Saltbox", url:"https://www.skiddle.com/whats-on/Nottingham/Saltbox/Panic-At-The-Emo-at-Saltbox-Nottingham/42830355/", img:"https://skiddle.imgix.net/2/4/d/2357984_39206417_Panic-At-The-Emo-at-Saltbox--Nottingham_1024.jpg", price:"From £8.50"},
-  {date:"2026-11-20", time:"10pm – late", city:"Worcester", venue:"Drummonds", url:"https://www.skiddle.com/whats-on/Worcester/DRUMMONDS/Panic-At-The-Emo-at-Drummonds-Worcester/42834765/", img:"https://skiddle.imgix.net/2/7/3/2359744_17053014_Panic-At-The-Emo-at-Drummonds--Worcester_1024.jpg"},
-  {date:"2026-11-20", time:"10pm – late", city:"Sheffield", venue:"Church – Temple Of Fun", url:"https://www.skiddle.com/whats-on/Sheffield/Church---The-Temple-Of-Fun/Panic-At-The-Emo-at-Church---Temple-Of-Fun-Sheffield/42834768/", img:"https://skiddle.imgix.net/2/9/7/2359747_67876114_Panic-At-The-Emo-at-Church---Temple-Of-Fun--Sheffield_1024.jpg"},
-  {date:"2026-11-21", time:"10pm – late", city:"Hemel Hempstead", venue:"The Sparrow Bar", url:"https://www.skiddle.com/whats-on/Hemel-Hempstead/The-Sparrow-Bar/Panic-At-The-Emo-at-The-Sparrow-Bar-Hemel-Hempstead/43044369/", img:"https://skiddle.imgix.net/8/4/0/2451493_26044563_Panic-At-The-Emo-at-The-Sparrow-Bar--Hemel-Hempstead_1024.jpg"},
-  {date:"2026-11-28", time:"11pm – 3am", city:"Derby", venue:"The Hairy Dog", url:"https://www.skiddle.com/whats-on/Derby/The-Hairy-Dog/Panic-At-The-Emo-at-The-Hairy-Dog-Derby/42834770/", img:"https://skiddle.imgix.net/a/7/6/2359749_14183066_Panic-At-The-Emo-at-The-Hairy-Dog--Derby_1024.jpg"},
-  {date:"2026-12-04", time:"10pm – 2am", city:"Hull", venue:"Polar Bear Music Club", url:"https://www.skiddle.com/whats-on/Hull/Polar-Bear-Music-Club/Panic-At-The-Emo-at-Polar-Bear-Music-Club-Hull/42834773/", img:"https://skiddle.imgix.net/8/7/a/2359752_50831532_Panic-At-The-Emo-at-Polar-Bear-Music-Club--Hull_1024.jpg"},
-  {date:"2026-12-05", time:"9pm – 1am", city:"Stratford-upon-Avon", venue:"Nellys Retro Vintage", url:"https://www.skiddle.com/e/43169709", img:"https://skiddle.imgix.net/d/e/a/2469337_84175712_Panic-At-The-Emo-at-Nellys-Retro-Vintage--Stratford_1024.jpg"},
-  {date:"2026-12-11", time:"10:30pm – 2:30am", city:"Chesterfield", special:"Xmas Special", title:"Christmas Special", venue:"Gasoline", url:"https://www.skiddle.com/whats-on/Sheffield/Gasoline/Panic-At-The-Emo-at-Gasoline-Chesterfield/42834777/", img:"https://skiddle.imgix.net/4/9/2/2359756_68626051_Panic-At-The-Emo-at-Gasoline--Chesterfield_1024.jpg"},
-  {date:"2026-12-12", time:"11pm – 3am", city:"Coventry", venue:"The Arches", url:"https://www.skiddle.com/e/43181597", img:""},
   {date:"2026-12-18", time:"10pm – 2am", city:"Milton Keynes", special:"Xmas Special", title:"Christmas Special", venue:"MK11", url:"https://www.skiddle.com/e/42834792", img:"https://skiddle.imgix.net/b/6/c/2359771_15811688_Panic-At-The-Emo-at-MK11--Milton-Keynes_1024.jpg"},
   {date:"2026-12-19", time:"10pm – 2am", city:"Newcastle-under-Lyme", special:"Xmas Special", title:"Christmas Special", venue:"The Rigger", url:"https://www.skiddle.com/whats-on/Newcastle-under-lyme/The-Rigger/Panic-At-The-Emo-at-The-Rigger-Newcastle-under-Lyme/42834759/", img:"https://skiddle.imgix.net/1/e/b/2359738_13912761_Panic-At-The-Emo-at-The-Rigger--Newcastle-under-Lyme_1024.jpg"},
   {date:"2026-12-31", time:"10pm – 2am", city:"Derby", venue:"The Hairy Dog", special:"NYE", title:"New Year's Eve", url:"https://www.skiddle.com/e/42834786", img:""},
+  {date:"2027-01-15", time:"10pm – 2am", city:"Worcester", venue:"Drummonds", url:"https://www.skiddle.com/e/43371739", img:"posters/panic-worcester-drummonds-15-jan.jpg"},
+  {date:"2027-01-22", time:"9pm – 1am", city:"Stratford-upon-Avon", venue:"Nellys Retro Vintage", url:"https://www.skiddle.com/e/43371741", img:"posters/panic-stratford-nellys-22-jan.jpg"},
+  {date:"2027-01-23", time:"11pm – 3am", city:"Reading", venue:"Sub89", url:"https://www.skiddle.com/e/43371114", img:"https://skiddle.imgix.net/d/8/f/2496768_66466274_Panic-At-The-Emo-at-Sub89--Reading_1024.jpg"},
+  {date:"2027-01-29", time:"11pm – 3am", city:"Derby", venue:"The Hairy Dog", url:"https://www.skiddle.com/e/43371742", img:"posters/panic-derby-hairy-dog-29-jan.jpg"},
   {date:"2027-01-30", time:"10pm – late", city:"Nuneaton", venue:"Queens Hall", url:"https://www.skiddle.com/whats-on/Coventry/Queens-Hall-Nuneaton/Panic-At-The-Emo-at-Queens-Hall-Nuneaton/42737278/", img:"https://skiddle.imgix.net/1/2/7/2342892_fbc18825_panic-at-the-emo-at-queens-hall-nuneaton_1024.jpg"},
-  {date:"2027-02-12", time:"10pm – 2am", city:"Bedford", venue:"The Cellar Bar", url:"https://www.skiddle.com/e/42834780", img:"https://skiddle.imgix.net/4/8/8/2359759_92568916_Panic-At-The-Emo-at-Cellar-Bar--Bedford_1024.jpg"}
+  {date:"2027-02-05", time:"11pm – 3am", city:"Bury St Edmunds", venue:"Natitude", url:"https://www.skiddle.com/e/43371744", img:"posters/panic-bury-natitude-5-feb.jpg"},
+  {date:"2027-02-12", time:"10pm – 2am", city:"Bedford", venue:"The Cellar Bar", url:"https://www.skiddle.com/e/42834780", img:"https://skiddle.imgix.net/4/8/8/2359759_92568916_Panic-At-The-Emo-at-Cellar-Bar--Bedford_1024.jpg"},
+  {date:"2027-02-13", time:"8pm – 12am", city:"Stafford", venue:"Shoestring", url:"https://www.skiddle.com/e/43368188", img:"https://skiddle.imgix.net/3/a/7/2495694_58443336_Panic-At-The-Emo-at-Shoestring--Stafford_1024.jpg"},
+  {date:"2027-02-20", time:"11pm – 3am", city:"Derby", venue:"The Hairy Dog", url:"https://www.skiddle.com/e/43371745", img:"posters/panic-derby-hairy-dog-20-feb.jpg"},
+  {date:"2027-02-26", time:"10pm – 2am", city:"Nottingham", venue:"Saltbox", url:"https://www.skiddle.com/e/43371746", img:"posters/panic-nottingham-saltbox-26-feb.jpg"},
+  {date:"2027-03-05", time:"10pm – 2am", city:"Hull", venue:"Polar Bear Music Club", url:"https://www.skiddle.com/e/43371747", img:"posters/panic-hull-polar-bear-5-mar.jpg"},
+  {date:"2027-03-12", time:"10pm – 2am", city:"Milton Keynes", venue:"MK11", url:"https://www.skiddle.com/e/43371748", img:"posters/panic-milton-keynes-mk11-12-mar.jpg"},
+  {date:"2027-03-19", time:"10pm – 2am", city:"Eastbourne", venue:"The Temple", url:"https://www.skiddle.com/e/43371750", img:"posters/panic-eastbourne-temple-19-mar.jpg"},
+  {date:"2027-03-26", time:"10pm – 2am", city:"Worcester", venue:"Drummonds", url:"https://www.skiddle.com/e/43371751", img:"posters/panic-worcester-drummonds-26-mar.jpg"},
+  {date:"2027-03-27", time:"11pm – 3am", city:"Derby", venue:"The Hairy Dog", url:"https://www.skiddle.com/e/43371752", img:"posters/panic-derby-hairy-dog-27-mar.jpg"}
 ];
 // ============================
 
